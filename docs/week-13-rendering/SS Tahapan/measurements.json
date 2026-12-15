@@ -1,0 +1,130 @@
+{
+  "probes": [
+    {
+      "route": "/baseline-csr",
+      "note": "initial",
+      "status": 200,
+      "ttfbMs": 28.5,
+      "totalMs": 34.4,
+      "bytes": 6797,
+      "cacheControl": "s-maxage=31536000, stale-while-revalidate",
+      "xNextjsCache": "HIT",
+      "hasLaptopText": false,
+      "hasSkeleton": true
+    },
+    {
+      "route": "/ssg",
+      "note": "hit-1",
+      "status": 200,
+      "ttfbMs": 22,
+      "totalMs": 23.5,
+      "bytes": 9278,
+      "cacheControl": "s-maxage=31536000, stale-while-revalidate",
+      "xNextjsCache": "HIT",
+      "hasLaptopText": false,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/ssg",
+      "note": "hit-2",
+      "status": 200,
+      "ttfbMs": 6.3,
+      "totalMs": 7.7,
+      "bytes": 9278,
+      "cacheControl": "s-maxage=31536000, stale-while-revalidate",
+      "xNextjsCache": "HIT",
+      "hasLaptopText": false,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/isr",
+      "note": "hit-1",
+      "status": 200,
+      "ttfbMs": 56.6,
+      "totalMs": 64.4,
+      "bytes": 12293,
+      "cacheControl": "s-maxage=30, stale-while-revalidate",
+      "xNextjsCache": "STALE",
+      "hasLaptopText": true,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/isr",
+      "note": "hit-2 <30s",
+      "status": 200,
+      "ttfbMs": 7.1,
+      "totalMs": 8.2,
+      "bytes": 12293,
+      "cacheControl": "s-maxage=30, stale-while-revalidate",
+      "xNextjsCache": "STALE",
+      "hasLaptopText": true,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/ssr",
+      "note": "request-1",
+      "status": 200,
+      "ttfbMs": 1005.8,
+      "totalMs": 1013,
+      "bytes": 12460,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "xNextjsCache": "-",
+      "hasLaptopText": true,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/ssr",
+      "note": "request-2",
+      "status": 200,
+      "ttfbMs": 952.4,
+      "totalMs": 955.5,
+      "bytes": 12460,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "xNextjsCache": "-",
+      "hasLaptopText": true,
+      "hasSkeleton": false
+    },
+    {
+      "route": "/streaming",
+      "note": "streaming",
+      "status": 200,
+      "ttfbMs": 88,
+      "totalMs": 1887.6,
+      "bytes": 10618,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "xNextjsCache": "-",
+      "hasLaptopText": true,
+      "hasSkeleton": true
+    }
+  ],
+  "browser": {
+    "csr": {
+      "bannerVisible": true,
+      "productsCount": 6,
+      "metaText": "Keranjang: 0 item",
+      "cls": 0.0609,
+      "ttfbMs": 6.4
+    },
+    "ssg": {
+      "metaText": "Waktu Build (Static Timestamp): 2026-12-15T01:14:11.447Z\nCoba refresh berkali-kali pada mode produksi: timestamp tidak akan berubah karena disajikan langsung dari cache statis.",
+      "cls": 0,
+      "ttfbMs": 17.8
+    },
+    "isr": {
+      "metaText": "Terakhir Diregenerasi: 2026-12-15T01:19:44.841Z\nReload dalam < 30 detik: timestamp tetap sama (Cache HIT). Tunggu > 30 detik lalu reload dua kali untuk melihat pembaruan latar belakang.",
+      "cls": 0,
+      "ttfbMs": 8
+    },
+    "ssr": {
+      "metaText": "Dirender di Server Pada: 2026-12-15T01:19:58.736Z\nSetiap kali Anda menekan Refresh, timestamp dan angka stok akan langsung diperbarui.",
+      "cls": 0,
+      "ttfbMs": 937.5
+    },
+    "streamingEarlySkeleton": true,
+    "streamingLate": {
+      "reviewsLoaded": true,
+      "cls": 0,
+      "ttfbMs": 49.9
+    }
+  }
+}
