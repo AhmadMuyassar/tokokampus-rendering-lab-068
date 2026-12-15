@@ -1,10 +1,7 @@
 # Matriks Perbandingan Strategi Rendering Modern
 
 **Tanggal:** 2026-12-08  
-**Penyusun:** Ahmad Muyassar Sur'an — [NIM Anda]  
-**Proyek / Repositori:** `tokokampus-rendering-lab` (Next.js 14.2.15 App Router) — [Tautan Repositori Git Anda]
-
----
+**Penyusun:** Ahmad Muyassar Sur'an - 60900124068
 
 ## 1. Tabel Perbandingan Strategi Rendering
 
